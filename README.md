@@ -16,7 +16,7 @@
 - 💻 I build **production-grade web platforms** — most recently **Medora Care**, a full-stack RTL e-commerce platform with an admin panel, CMS, visual page builder and an automated test suite
 - 🧠 Disciplined with **structured data & documentation** — audit-grade financial document handling, Scrum progress reporting, project coordination
 - 🤖 Also into **robotics & Arduino**, quantitative signal bots, and clean engineering workflows
-- 🔎 **Open to internships & junior full-stack roles** — available full-time from **January 2027**
+- 🔎 **Open to internships & junior full-stack roles**
 - 📫 Reach me at **kia.peiro@gmail.com**
 
 ## 🛠 Tech stack
