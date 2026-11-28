@@ -12,7 +12,7 @@
 
 ## ⚡ About me
 
-- 🎓 B.Sc. **Industrial Engineering** @ Islamic Azad University, Science & Research Branch, Tehran — GPA **18.86 / 20**
+- 🎓 B.Sc. **Industrial Engineering** @ Islamic Azad University, Science & Research Branch, Tehran
 - 💻 I build **production-grade web platforms** — most recently **Medora Care**, a full-stack RTL e-commerce platform with an admin panel, CMS, visual page builder and an automated test suite
 - 🧠 Disciplined with **structured data & documentation** — audit-grade financial document handling, Scrum progress reporting, project coordination
 - 🤖 Also into **robotics & Arduino**, quantitative signal bots, and clean engineering workflows
